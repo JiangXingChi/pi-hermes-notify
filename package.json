@@ -1,0 +1,26 @@
+{
+  "name": "pi-hermes-notify",
+  "version": "0.1.0",
+  "description": "Route pi-hermes-memory's background console messages through Pi's ctx.ui.notify so they never overwrite the TUI input box.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-hermes-memory",
+    "tui"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node tests/shim.test.mjs"
+  },
+  "license": "MIT",
+  "author": "JiangXingChi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JiangXingChi/pi-hermes-notify.git"
+  }
+}
